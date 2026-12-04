@@ -63,6 +63,7 @@ Dezembro de 2026 (tarefa mensal de 20/11/2026): nenhum post novo. O mês já tem
   - 10/12/2026 18:00 · Comp A ou B (MSI 2026, final, jogo 5) → dica "Como fechar a partida" (atemporal/2026-12/dica-fechar-partida.mp4, vídeo novo, guia no blog: fim-de-jogo-como-fechar). Novo id: 447779459 (uuid 1384739306514565992).
   - 19/12/2026 18:00 · Comp A ou B (CBLOL 2026, final, jogo 5) → dica "Como jogar atrás" (atemporal/2026-12/dica-jogar-atras.mp4, vídeo novo, guia no blog: como-jogar-atras). Novo id: 447779516 (uuid 4911281151382931007).
   - Os vídeos de Comp A ou B jogo 5 (Mundial 2025, MSI 2026 e CBLOL 2026) ficam livres. Em janeiro de 2027 ainda há um Comp A ou B agendado (05/01, Mundial 2025 jogo 2): a próxima revisão decide a troca.
+- 03/12/2026 (tarefa diária): post de 29/12/2026 18:00 (Quem countera Kayn) reaproveitado em 2026-12-03 para a novidade "CBLOL 2027: arena nova e estreia em 23/01" (jogo/2026-12-03-novidade-arena-cblol.mp4), 04/12 às 12:00. Novo id no Metricool: 453518596 (uuid 7099292360442201327). Dezembro continua em 20; o vídeo Quem countera Kayn volta a ficar livre para outro mês e não há post de 29 a 31/12. Novidades em dezembro: 1 de 3. Fontes: JWave e Pichau Arena (anúncio da Riot de 02/12/2026).
 
 ## Fontes das datas
 
