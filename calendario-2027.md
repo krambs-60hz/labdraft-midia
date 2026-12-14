@@ -19,7 +19,7 @@ Regra: a tarefa mensal deixa livres as vagas reservadas do mês (coluna "Vagas l
 
 | Mês | Jogo (patches e temporada) | Competitivo | Vagas livres | Temas atemporais sugeridos |
 |---|---|---|---|---|
-| Jan | Patch 27.01 e começo da temporada 2027 (estimativa: 1ª ou 2ª semana); 2º patch no fim do mês | Ligas voltando (LCK, LPL, LEC); CBLOL 2027 começa (em 2026 a Copa CBLOL começou em 17/01); tier 2/Academy (a confirmar) | 8 | O que mudou na temporada nova; metas para subir de elo no ano; pool de campeões |
+| Jan | Patch 27.01 e começo da temporada 2027 (estimativa: 07/01, quinta; Riot ainda não confirmou); 2º patch (27.02) no fim do mês (estimativa: 20 ou 21/01) | LEC volta em 15/01 (confirmado); LCK, LPL e LCS (a confirmar); **CBLOL 2027 estreia em 23/01 (sábado, confirmado)**, na Riot Games Arena São Paulo 2, ingressos a partir de 12/01; dias de jogo depois da estreia a confirmar (em 2026, fins de semana); tier 2/Academy (a confirmar) | 8 | O que mudou na temporada nova; metas para subir de elo no ano; pool de campeões |
 | Fev | 2 patches (estimativa: a cada 2 semanas) | CBLOL (Copa CBLOL e playoffs, estimativa); ligas regionais; classificação para o First Stand | 8 | Comp A ou B das finais de 2026; counters dos campeões mais jogados |
 | Mar | 2 patches | First Stand 2027 (estimativa: março); CBLOL e tier 2 | 9 | Draft: blind pick, counterpick; dicas de visão |
 | Abr | 2 patches; possível nova temporada no fim do mês (em 2026 foi 29/04) | CBLOL (etapa 2, estimativa); tier 2; outras ligas | 8 | Ondas e farm; comps temáticas |
@@ -44,8 +44,21 @@ Campeões novos: a Riot anuncia poucas semanas antes do lançamento. A tarefa di
 A tarefa mensal anota aqui, por mês, o id do Metricool, a data e o assunto de cada post atemporal que agendou. A tarefa diária só reaproveita posts desta lista ou dos tipos atemporais antigos (que começam com "Mundial 2025, final", "MSI 2026, final", "CBLOL 2026, final", "Quem countera", "Montei uma comp", "... explicados em segundos" ou "... hábitos simples").
 
 Janeiro de 2027 (passados de outubro de 2026 em 25/10/2026, para outubro não passar de 20):
-- 05/01/2027 18:00 · Mundial 2025, final, jogo 2: KT × T1 (comp A ou B)
+- 05/01/2027 18:00 · Mundial 2025, final, jogo 2: KT × T1 (comp A ou B) → trocado na revisão de 14/12/2026 pela dica "Quer subir de elo em 2027?" (id 468171621)
 - 08/01/2027 18:00 · Draft do dia (novidade do site)
+
+Janeiro de 2027 (tarefa mensal de 14/12/2026): 10 posts novos, vagas = 20 − 2 − 8 = 10. Total do mês no Metricool: 12; ficam 8 vagas para patch, novidade e CBLOL. Dias deixados livres para a tarefa diária: 07/01 (patch 27.01, estimativa), 20 e 21/01 (patch 27.02, estimativa) e os fins de semana a partir da estreia do CBLOL (23, 24, 30 e 31/01). Vídeos em atemporal/2027-01, com links raw fixados no commit 9b93297. Todos com a pergunta também no último slide (aprendizado de 14/12 em metricas.md).
+- 01/01/2027 18:00 · dica (mentalidade): "Você está jogando com tilt e nem percebeu?" · dica-sinais-de-tilt.mp4 · guia tilt-e-mentalidade · id 468181055 (uuid 3884635711699110526)
+- 04/01/2027 18:00 · Quem countera Zed? (mid: Cassiopeia, Taliyah, Vex, Annie, Jayce) · quem-countera-zed.mp4 · id 468181446 (uuid 3310013820460026408)
+- 10/01/2027 18:00 · Qual a nota? Comp só de campeões para iniciantes (Garen, Warwick, Annie, Ashe, Nautilus; A, 81/100) · nota-comp-iniciantes.mp4 · id 468181480 (uuid 2455070516119030789)
+- 12/01/2027 18:00 · dica (fase de rotas): "Você ganha a rota sem abater ninguém?" · dica-trocas-na-rota.mp4 · guia trocas-na-rota · id 468181517 (uuid -3684842146709549178)
+- 14/01/2027 18:00 · Quem countera Kayn? (jungle: Maokai, Rammus, Poppy, Taliyah, Fiddlesticks) · quem-countera-kayn.mp4 · id 468181550 (uuid 7881450730402039873)
+- 16/01/2027 18:00 · Qual a nota? Comp só de atiradores (Vayne, Kindred, Corki, Jinx, Senna; D, 37/100) · nota-comp-atiradores.mp4 · id 468182047 (uuid -7390404816037657243)
+- 18/01/2027 18:00 · dica (caçador): "Você sabe qual rota gankar primeiro?" · dica-cacador-ganks.mp4 · guia cacador-rota-e-ganks · id 468182082 (uuid -5877515434582258087)
+- 22/01/2027 18:00 · Quem countera Teemo? (top: Renekton, Yasuo, Akali, Ambessa, Camille) · quem-countera-teemo.mp4 · id 468182117 (uuid -64997048337217400)
+- 26/01/2027 18:00 · dica (lutas): "Por que o seu atirador morre primeiro na luta?" · dica-posicionamento-lutas.mp4 · guia posicionamento-em-lutas · id 468182141 (uuid 8853323841209189828)
+- 28/01/2027 18:00 · Qual a nota? Comp só de bichos (Nasus, Warwick, Fizz, Kog'Maw, Yuumi; C, 55/100) · nota-comp-bichos.mp4 · id 468182174 (uuid 2289959283830637019)
+- Mix: 4 dicas, 3 Quem countera (no máximo 1 por semana, pela queda do formato), 3 Qual a nota; nenhum Comp A ou B, termo ou recurso do site (o Draft do dia de 08/01 já é o recurso daquela semana). Notas e counters conferidos no build de 14/12/2026 (versão ddaf732c).
 
 Dezembro de 2026 (tarefa mensal de 20/11/2026): nenhum post novo. O mês já tem 20 posts agendados desde 16/10/2026 (01, 02, 04, 05, 07, 08, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28 e 29/12, às 18:00), então vagas = 20 − 20 − 5 = −5. Patch 26.24 em 09/12/2026 (quarta), dia sem post: o vídeo do patch e qualquer competitivo/novidade de dezembro precisam reaproveitar um atemporal desta lista (regra da tarefa diária). Competitivo de dezembro: nada confirmado (pré-temporada e mercado).
 
@@ -81,3 +94,4 @@ Dezembro de 2026 (tarefa mensal de 20/11/2026): nenhum post novo. O mês já tem
 - Mundial 2027 na Coreia do Sul, datas provisórias: Insider Gaming (KeSPA), https://insider-gaming.com/lol-worlds-2027-tentative-dates-shared-by-kespa-as-host-city-search-begins/
 - Ritmo de patches (24 por ano, 3 temporadas, a cada 2 semanas) com base em 2026: esports.gg, https://esports.gg/news/league-of-legends/2026-lol-patch-schedule/ e o calendário oficial de patches da Riot, https://support-leagueoflegends.riotgames.com/hc/articles/360018987893
 - Patch 26.23 em 18/11/2026 e patch 26.24 em 09/12/2026 (conferido em 20/11/2026): esports.gg, https://esports.gg/news/league-of-legends/2026-lol-patch-schedule/ e esports.net, https://www.esports.net/news/lol/lol-patch-schedule/ (a página oficial da wiki não abriu; 26.23 saiu na data prevista)
+- Janeiro de 2027 (conferido em 14/12/2026): LEC volta em 15/01/2027: u.gg, https://u.gg/lol/news/lec-lcs-2027-start-date e Sheep Esports, https://www.sheepesports.com/kr/articles/lec-returns-on-january-15-with-a-single-format-for-2027-and-no-more-best-of-ones/en. CBLOL 2027 estreia em 23/01/2027 na Riot Games Arena São Paulo 2 (ingressos a partir de 12/01): JWave, https://www.jwave.com.br/2026/12/riot-games-anuncia-segunda-arena-em-sao-paulo-para-receber-vct-americas-e-cblol-em-2027/ e Game Overdrive, https://gameoverdrive.com.br/riot-games-arena-sao-paulo-2/. Patch 27.01 em 07/01/2027 continua estimativa: u.gg e Strafe dão 07/01 como provável, mas a Riot não confirmou e o calendário oficial ainda só lista 2026 (https://support.riotgames.com/ms-my/league-of-legends/gameplay/patch-schedule-league-of-legends). First Stand 2027: datas não anunciadas.
