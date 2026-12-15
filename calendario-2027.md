@@ -88,6 +88,7 @@ Dezembro de 2026 (tarefa mensal de 20/11/2026): nenhum post novo. O mês já tem
   - Os vídeos Quem countera Nasus (videos-v2/55-c-nasus.mp4) e Comp A ou B Mundial 2025 jogo 2 ficam livres. Pendentes das próximas 3 semanas: 14/12 Quem countera Kai'Sa, 16/12 Quem countera Katarina, 17/12 dica morra menos, 19/12 dica jogar atrás, 20/12 Quem countera Blitzcrank, 22/12 Quem countera Malphite, 23/12 dica ondas, 25/12 comp Yasuo e Yone, 26/12 comp só de corpo a corpo, 28/12 dica condição de vitória. Sem post de 29 a 31/12 (cota cheia). O patch 26.24 (09/12) ficou sem vídeo.
 
 - 14/12/2026 (tarefa diária): post de 26/12/2026 18:00 (Montei uma comp só de corpo a corpo) reaproveitado em 2026-12-14 para o vídeo do patch 26.24 (jogo/2026-12-14-patch-26-24.mp4), 15/12 às 12:00. Novo id no Metricool: 468175487 (uuid -6459517131233146162). Dezembro continua em 20; o vídeo da comp só de corpo a corpo volta a ficar livre. Sem post de 29 a 31/12. Fontes: notas oficiais do 26.24 em pt-BR, Dot Esports e GameLeap.
+- 14/12/2026 (tarefa diária, 23:50): post de 25/12/2026 18:00 (Montei uma comp com Yasuo e Yone no mesmo time) reaproveitado em 2026-12-14 para a novidade "KaBuM! de volta ao CBLOL 2027" (jogo/2026-12-15-novidade-kabum-cblol.mp4), 15/12 às 18:00 (às 12:00 já sai o patch 26.24). Novo id no Metricool: 468797425 (uuid -44944029263181701). Dezembro continua em 20; o vídeo Yasuo e Yone volta a ficar livre para outro mês. Sem post de 24 a 27/12 e de 29 a 31/12. Novidades em dezembro: 2 de 3. Fontes: Mais Esports, Terra, Itatiaia e Wikipedia.
 
 ## Fontes das datas
 
